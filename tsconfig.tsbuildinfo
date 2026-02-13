@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/config.ts","./src/db.ts","./src/index.ts","./src/middlewares.ts","./src/schema.ts","./src/routes/accounts.ts","./src/routes/index.ts","./src/routes/user.ts","./src/types/express.d.ts"],"version":"5.9.3"}
